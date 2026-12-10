@@ -1,4 +1,4 @@
-FROM httpd:2.4@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959
+FROM httpd:2.4@sha256:08129289a2d280a9f26546a5d339ca02111256a49a56c713a2da3dcb16a57c1e
 
 RUN apt-get update && apt-get install -y php5 php5-mysql
 
